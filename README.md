@@ -1,6 +1,6 @@
 # Kody świadczeń zdrowia – OpenClaw
 
-Wtyczka OpenClaw do wyszukiwania kodów świadczeń NFZ i specjalności CeZ po kodzie lub nazwie. Zobacz także [terminy leczenia nfz](https://terminy-leczenia-nfz.pl/).
+Wtyczka OpenClaw do wyszukiwania kodów świadczeń NFZ i specjalności CeZ po kodzie lub nazwie. Zobacz także [terminy leczenia nfz](https://terminy-leczenia-nfz.pl/). Wyszukiwarke terminów zabiegów i badań na NFZ.
 
 ## Funkcje
 
