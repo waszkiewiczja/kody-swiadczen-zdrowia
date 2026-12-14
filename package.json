@@ -1,0 +1,27 @@
+{
+  "name": "openclaw-kody-nfz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline NFZ benefit and CeZ specialty code lookup for OpenClaw.",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "register.js",
+    "search.js",
+    "catalog.js",
+    "openclaw.plugin.json"
+  ],
+  "dependencies": {
+    "openclaw": "2026.4.10"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.4.10",
+      "minGatewayVersion": "2026.4.10"
+    }
+  }
+}

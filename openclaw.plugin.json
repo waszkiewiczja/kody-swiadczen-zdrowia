@@ -1,0 +1,10 @@
+{
+  "id": "kody-nfz",
+  "name": "Kody świadczeń NFZ i CeZ",
+  "description": "Offline lookup of NFZ benefit and CeZ specialty codes.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
